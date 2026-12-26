@@ -1,0 +1,17 @@
+{
+  "name": "7Pumas Match Sponsorship",
+  "short_name": "7Pumas",
+  "description": "Configuratore 3D interattivo per acquistare e prenotare spazi di sponsorizzazione sul completo ufficiale del 7Pumas partita per partita.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090B",
+  "theme_color": "#09090B",
+  "icons": [
+    {
+      "src": "/assets/aistudio/logo_piccolo_7Pumas_74f9c201.jpeg",
+      "sizes": "any",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
