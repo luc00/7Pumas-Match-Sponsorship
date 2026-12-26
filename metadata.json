@@ -1,0 +1,6 @@
+{
+  "name": "7Pumas Match Sponsorship",
+  "description": "Configuratore 3D interattivo per acquistare e prenotare spazi di sponsorizzazione sul completo ufficiale del 7Pumas partita per partita.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
